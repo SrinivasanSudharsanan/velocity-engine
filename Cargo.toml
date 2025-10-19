@@ -1,0 +1,14 @@
+[package]
+name = "velocity-engine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+arrow = "56.2.0"
+futures = "0.3"
+tokio = { version = "1.0", features = ["full", "rt-multi-thread", "macros"] }
+num_cpus = "1.0"
+regex = "1.12.2"
+
+[dev-dependencies]
+tokio = { version = "1.0", features = ["full", "rt-multi-thread", "macros"] }
